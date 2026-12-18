@@ -1,0 +1,60 @@
+{
+    "results": [
+        {
+            "fileId": 230114771687937,
+            "filter": "6LKo",
+            "feature": "Alexa Fluor 647-A",
+            "type": "median",
+            "result": 0.444
+        },
+        {
+            "fileId": 230114771687937,
+            "filter": "UIhI",
+            "feature": "Alexa Fluor 647-A",
+            "type": "median",
+            "result": 0.404
+        },
+        {
+            "fileId": 230114771687937,
+            "filter": "fMF1",
+            "feature": "Alexa Fluor 647-A",
+            "type": "median",
+            "result": null
+        },
+        {
+            "fileId": 230114771687937,
+            "filter": "VmtM",
+            "feature": "Alexa Fluor 647-A",
+            "type": "median",
+            "result": 0.404
+        },
+        {
+            "fileId": 264546109960164,
+            "filter": "6LKo",
+            "feature": "Alexa Fluor 647-A",
+            "type": "median",
+            "result": 1.05
+        },
+        {
+            "fileId": 264546109960164,
+            "filter": "UIhI",
+            "feature": "Alexa Fluor 647-A",
+            "type": "median",
+            "result": 0.667
+        },
+        {
+            "fileId": 264546109960164,
+            "filter": "fMF1",
+            "feature": "Alexa Fluor 647-A",
+            "type": "median",
+            "result": null
+        },
+        {
+            "fileId": 264546109960164,
+            "filter": "VmtM",
+            "feature": "Alexa Fluor 647-A",
+            "type": "median",
+            "result": 0.667
+        }
+    ]
+}
