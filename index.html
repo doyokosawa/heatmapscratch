@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Heatmap</title>
+    <style>
+      body { margin: 0; font: 14px/1.45 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: #1d232b; display: flex; min-height: 100vh; }
+      aside { width: 310px; flex: none; padding: 14px 16px; border-right: 1px solid #dde1e6; background: #f7f8fa; overflow-y: auto; max-height: 100vh; box-sizing: border-box; }
+      main { flex: 1; min-width: 0; padding: 16px 20px; overflow: auto; max-height: 100vh; box-sizing: border-box; }
+      h1 { font-size: 16px; margin: 0 0 4px; }
+      h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: #5b6470; margin: 18px 0 6px; }
+      h3 { font-size: 13px; margin: 10px 0 2px; }
+      label { display: block; margin: 6px 0; }
+      label.inline { display: flex; gap: 6px; align-items: center; }
+      select, input[type=range] { width: 100%; margin-top: 2px; }
+      button { font: inherit; font-size: 12px; padding: 3px 8px; margin-top: 8px; }
+      .muted { color: #5b6470; font-size: 12px; }
+      .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+      #status { font-size: 12px; color: #5b6470; margin-bottom: 10px; min-height: 16px; }
+      #status.error { color: #b42318; }
+      #tooltip { position: fixed; z-index: 10; pointer-events: none; max-width: 360px; font-size: 12px; line-height: 1.4; background: #1d232b; color: #fff; padding: 7px 10px; border-radius: 5px; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+      #tooltip .tip-title { font-weight: 600; }
+      #tooltip .tip-line { color: #c9cfd8; }
+      #tooltip table { border-collapse: collapse; margin-top: 4px; }
+      #tooltip td { padding: 1px 10px 1px 0; }
+      #tooltip td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+      [hidden] { display: none !important; }
+    </style>
+  </head>
+  <body>
+    <aside>
+      <h1>Heatmap</h1>
+      <p class="muted">funkyheatmapjs draws it; d3 prepares the scales, colors and groups.</p>
+
+      <h2>Data</h2>
+      <label>Stats results (JSON, one or more)
+        <input id="results-input" type="file" accept=".json,application/json" multiple />
+      </label>
+      <label>Metadata (JSON)
+        <input id="metadata-input" type="file" accept=".json,application/json" />
+      </label>
+      <p id="summary" class="muted"></p>
+
+      <h2>View</h2>
+      <label>Rows × columns <select id="view"></select></label>
+      <label id="slice-wrap"><span id="slice-label"></span> <select id="slice"></select></label>
+      <label class="inline"><input id="swap" type="checkbox" /> Swap rows and columns</label>
+      <div id="groups"></div>
+
+      <h2>Color</h2>
+      <label>Measure <select id="color-type"></select></label>
+      <div class="row2">
+        <label>Scaled over <select id="color-scope"></select></label>
+        <label>Range
+          <select id="color-range">
+            <option value="max">0 to max</option>
+            <option value="minmax">min to max</option>
+          </select>
+        </label>
+      </div>
+      <label class="inline"><input id="color-log" type="checkbox" /> log10(x + 1)</label>
+      <label>Palette <select id="palette"></select></label>
+
+      <h2>Size</h2>
+      <label>Measure <select id="size-type"></select></label>
+      <div id="size-options">
+        <label>Scaled over (0 to max) <select id="size-scope"></select></label>
+        <label class="inline"><input id="size-log" type="checkbox" /> log10(x + 1)</label>
+      </div>
+
+      <h2>Display</h2>
+      <label>Shape
+        <select id="geom">
+          <option value="circle">circle</option>
+          <option value="funkyrect">funkyrect (circle that becomes a square)</option>
+          <option value="rect">rect (color only)</option>
+        </select>
+      </label>
+      <label>Row height <span id="row-height-value" class="muted"></span>
+        <input id="row-height" type="range" min="16" max="40" value="24" />
+      </label>
+      <button id="export">Export SVG</button>
+    </aside>
+    <main>
+      <div id="status"></div>
+      <div id="heatmap"></div>
+      <div id="tooltip" hidden></div>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

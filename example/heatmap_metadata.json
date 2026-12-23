@@ -1,0 +1,355 @@
+{
+    "files": [
+        {
+            "fileId": 266183493392208,
+            "name": "WNT_D01_Media.fcs",
+            "metadata": {
+                "Donor": "D01",
+                "Treatment": "Media"
+            }
+        },
+        {
+            "fileId": 20512201209951,
+            "name": "WNT_D01_DrugA.fcs",
+            "metadata": {
+                "Donor": "D01",
+                "Treatment": "Drug A"
+            }
+        },
+        {
+            "fileId": 56007741380765,
+            "name": "WNT_D02_Media.fcs",
+            "metadata": {
+                "Donor": "D02",
+                "Treatment": "Media"
+            }
+        },
+        {
+            "fileId": 90163249375618,
+            "name": "WNT_D02_DrugA.fcs",
+            "metadata": {
+                "Donor": "D02",
+                "Treatment": "Drug A"
+            }
+        },
+        {
+            "fileId": 160429374916670,
+            "name": "WNT_D03_Media.fcs",
+            "metadata": {
+                "Donor": "D03",
+                "Treatment": "Media"
+            }
+        },
+        {
+            "fileId": 194859614787369,
+            "name": "WNT_D03_DrugA.fcs",
+            "metadata": {
+                "Donor": "D03",
+                "Treatment": "Drug A"
+            }
+        },
+        {
+            "fileId": 214369668950093,
+            "name": "WNT_D04_Media.fcs",
+            "metadata": {
+                "Donor": "D04",
+                "Treatment": "Media"
+            }
+        },
+        {
+            "fileId": 230114771687937,
+            "name": "WNT_D04_DrugA.fcs",
+            "metadata": {
+                "Donor": "D04",
+                "Treatment": "Drug A"
+            }
+        },
+        {
+            "fileId": 264546109960164,
+            "name": "WNT_D05_Media.fcs",
+            "metadata": {
+                "Donor": "D05",
+                "Treatment": "Media"
+            }
+        },
+        {
+            "fileId": 234609476893948,
+            "name": "WNT_D05_DrugA.fcs",
+            "metadata": {
+                "Donor": "D05",
+                "Treatment": "Drug A"
+            }
+        },
+        {
+            "fileId": 269040148721027,
+            "name": "WNT_D06_Media.fcs",
+            "metadata": {
+                "Donor": "D06",
+                "Treatment": "Media"
+            }
+        },
+        {
+            "fileId": 57281319625006,
+            "name": "WNT_D06_DrugA.fcs",
+            "metadata": {
+                "Donor": "D06",
+                "Treatment": "Drug A"
+            }
+        },
+        {
+            "fileId": 93086081371782,
+            "name": "WNT_D07_Media.fcs",
+            "metadata": {
+                "Donor": "D07",
+                "Treatment": "Media"
+            }
+        },
+        {
+            "fileId": 136313450886508,
+            "name": "WNT_D07_DrugA.fcs",
+            "metadata": {
+                "Donor": "D07",
+                "Treatment": "Drug A"
+            }
+        },
+        {
+            "fileId": 206303401172626,
+            "name": "WNT_D08_Media.fcs",
+            "metadata": {
+                "Donor": "D08",
+                "Treatment": "Media"
+            }
+        },
+        {
+            "fileId": 61810190617456,
+            "name": "WNT_D08_DrugA.fcs",
+            "metadata": {
+                "Donor": "D08",
+                "Treatment": "Drug A"
+            }
+        },
+        {
+            "fileId": 97065196552937,
+            "name": "WNT_D09_Media.fcs",
+            "metadata": {
+                "Donor": "D09",
+                "Treatment": "Media"
+            }
+        },
+        {
+            "fileId": 140257866814251,
+            "name": "WNT_D09_DrugA.fcs",
+            "metadata": {
+                "Donor": "D09",
+                "Treatment": "Drug A"
+            }
+        },
+        {
+            "fileId": 210523365194146,
+            "name": "WNT_D10_Media.fcs",
+            "metadata": {
+                "Donor": "D10",
+                "Treatment": "Media"
+            }
+        },
+        {
+            "fileId": 244679339662350,
+            "name": "WNT_D10_DrugA.fcs",
+            "metadata": {
+                "Donor": "D10",
+                "Treatment": "Drug A"
+            }
+        },
+        {
+            "fileId": 280209375034471,
+            "name": "WNT_D11_Media.fcs",
+            "metadata": {
+                "Donor": "D11",
+                "Treatment": "Media"
+            }
+        },
+        {
+            "fileId": 34539626310130,
+            "name": "WNT_D11_DrugA.fcs",
+            "metadata": {
+                "Donor": "D11",
+                "Treatment": "Drug A"
+            }
+        },
+        {
+            "fileId": 103155963172452,
+            "name": "WNT_D12_Media.fcs",
+            "metadata": {
+                "Donor": "D12",
+                "Treatment": "Media"
+            }
+        },
+        {
+            "fileId": 178839475846546,
+            "name": "WNT_D12_DrugA.fcs",
+            "metadata": {
+                "Donor": "D12",
+                "Treatment": "Drug A"
+            }
+        }
+    ],
+    "filters": [
+        {
+            "id": "dHwa",
+            "name": "Live",
+            "parentName": "AF Lo",
+            "path": "Cells / Single Cells / AF Lo / Live"
+        },
+        {
+            "id": "UIhI",
+            "name": "CD3",
+            "parentName": "Live",
+            "path": "Cells / Single Cells / AF Lo / Live / CD3"
+        },
+        {
+            "id": "VmtM",
+            "name": "CD4",
+            "parentName": "CD3",
+            "path": "Cells / Single Cells / AF Lo / Live / CD3 / CD4"
+        },
+        {
+            "id": "fMF1",
+            "name": "CD8",
+            "parentName": "CD3",
+            "path": "Cells / Single Cells / AF Lo / Live / CD3 / CD8"
+        },
+        {
+            "id": "FD5T",
+            "name": "Ki67",
+            "parentName": "CD4",
+            "path": "Cells / Single Cells / AF Lo / Live / CD3 / CD4 / Ki67"
+        },
+        {
+            "id": "OEvh",
+            "name": "PD1",
+            "parentName": "CD4",
+            "path": "Cells / Single Cells / AF Lo / Live / CD3 / CD4 / PD1"
+        },
+        {
+            "id": "M9WO",
+            "name": "IFNg",
+            "parentName": "CD4",
+            "path": "Cells / Single Cells / AF Lo / Live / CD3 / CD4 / IFNg"
+        },
+        {
+            "id": "KxgG",
+            "name": "Treg",
+            "parentName": "CD25+CD127-",
+            "path": "Cells / Single Cells / AF Lo / Live / CD3 / CD4 / CD25 / CD25+CD127- / Treg"
+        },
+        {
+            "id": "GXhY",
+            "name": "Ki67",
+            "parentName": "CD8",
+            "path": "Cells / Single Cells / AF Lo / Live / CD3 / CD8 / Ki67"
+        },
+        {
+            "id": "ZV5a",
+            "name": "PD1",
+            "parentName": "CD8",
+            "path": "Cells / Single Cells / AF Lo / Live / CD3 / CD8 / PD1"
+        },
+        {
+            "id": "9CLD",
+            "name": "GzB",
+            "parentName": "CD8",
+            "path": "Cells / Single Cells / AF Lo / Live / CD3 / CD8 / GzB"
+        },
+        {
+            "id": "uDRY",
+            "name": "IFNg",
+            "parentName": "CD8",
+            "path": "Cells / Single Cells / AF Lo / Live / CD3 / CD8 / IFNg"
+        },
+        {
+            "id": "6LKo",
+            "name": "Cluster01",
+            "parentName": "FlowSOM metaclusters",
+            "path": "FlowSOM metaclusters / Cluster01"
+        },
+        {
+            "id": "BuZR",
+            "name": "Cluster02",
+            "parentName": "FlowSOM metaclusters",
+            "path": "FlowSOM metaclusters / Cluster02"
+        },
+        {
+            "id": "0yBL",
+            "name": "Cluster03",
+            "parentName": "FlowSOM metaclusters",
+            "path": "FlowSOM metaclusters / Cluster03"
+        }
+    ],
+    "features": [
+        {
+            "id": "BUV805-A",
+            "marker": "CD3",
+            "laser": "UV"
+        },
+        {
+            "id": "APC-Fire 810-A",
+            "marker": "CD4",
+            "laser": "Red"
+        },
+        {
+            "id": "BV570-A",
+            "marker": "CD8",
+            "laser": "Violet"
+        },
+        {
+            "id": "BUV661-A",
+            "marker": "CD127",
+            "laser": "UV"
+        },
+        {
+            "id": "PE-Fire 700-A",
+            "marker": "CD25",
+            "laser": "Yellow-green"
+        },
+        {
+            "id": "BV421-A",
+            "marker": "FOXP3",
+            "laser": "Violet"
+        },
+        {
+            "id": "PE-Cy7-A",
+            "marker": "CTLA4",
+            "laser": "Yellow-green"
+        },
+        {
+            "id": "BV480-A",
+            "marker": "Ki67",
+            "laser": "Violet"
+        },
+        {
+            "id": "BV711-A",
+            "marker": "PD1",
+            "laser": "Violet"
+        },
+        {
+            "id": "BB515-A",
+            "marker": "TIM3",
+            "laser": "Blue"
+        },
+        {
+            "id": "Alexa Fluor 700-A",
+            "marker": "GzB",
+            "laser": "Red"
+        },
+        {
+            "id": "BUV395-A",
+            "marker": "IFNg",
+            "laser": "UV"
+        },
+        {
+            "id": "Alexa Fluor 647-A",
+            "marker": null,
+            "laser": "Red"
+        }
+    ]
+}
